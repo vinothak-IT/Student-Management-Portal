@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Details Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    
+    <!-- College Info Section -->
+    <div class="college-header">
+      <img src="AV.LOGO.jpg" alt="College Logo" class="college-logo">
+      <div>
+        <h1 class="college-name">AV INSTITUTE OF ARTS & SCIENCE (CO-EDUCATION) </h1>
+        <h2 class="portal-title">Student Details Portal</h2>
+      </div>
+    </div>
+    
+    <div class="form-section">
+      <h2>Enter Student Detail</h2>
+      <form id="studentForm">
+        <input type="text" id="name" placeholder="Student Name" required>
+        <input type="text" id="rollNo" placeholder="Roll Number" required>
+        <input type="email" id="email" placeholder="Email" required>
+        
+        <select id="course" required>
+          <option value="">Select Course</option>
+          <option value="IT">IT</option>
+          <option value="AI/DS">AI/DS</option>
+          <option value="ECE">ECE</option>
+          <option value="EEE">EEE</option>
+          <option value="CSE">CSE</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <input type="text" id="otherCourse" placeholder="Enter your course" style="display:none;">
+
+        <button type="submit" id="submitBtn">Add Student</button>
+      </form>
+
+      <!-- Warning message -->
+      <div id="message"></div>
+    </div>
+
+    <div class="students-section">
+      <h2>Student List</h2>
+      <div id="studentList"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
